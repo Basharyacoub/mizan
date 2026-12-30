@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39;; img-src &#39;self&#39; data: blob:; media-src &#39;self&#39; blob:; connect-src &#39;self&#39; https://shlusphjrybwvosdhaaj.supabase.co https://world.openfoodfacts.org https://search.openfoodfacts.org; object-src &#39;none&#39;; base-uri &#39;none&#39;; form-action &#39;none&#39;">
+
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="احذف حسابك وبياناتك من تطبيق ميزان" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <title>حذف الحساب - ميزان</title>
+    <script type="module" crossorigin src="./assets/delete-account-BRSA7w41.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-BnyTyFZV.js">
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BLXQ4ufn.js">
+    <link rel="modulepreload" crossorigin href="./assets/dist-BL2a6dpH.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-C1Xosu3A.css">
+  <link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
+  <body>
+    <main class="page doc">
+      <h1>حذف حسابك في ميزان <small lang="en" dir="ltr">Delete your Mizan account</small></h1>
+      <p>من هون بتحذف حسابك بدون ما تحتاج التطبيق. بينمسح إيميلك وكل بياناتك المتزامنة من السيرفر فوراً: الوزن والقياسات والأكل والتمارين والأهداف. <b>ما في رجعة.</b></p>
+      <p lang="en" dir="ltr">This permanently removes your login and all synced data (weight, measurements, food, workouts, goals) from our server right away. Sign in with your password, or use an email code if you forgot it.</p>
+      <section class="card">
+        <form id="who">
+          <label class="field"><span>الإيميل <small lang="en">Email</small></span><input id="email" type="email" dir="ltr" autocomplete="username" required /></label>
+          <label class="field" id="passrow"><span>كلمة السر <small lang="en">Password</small></span><input id="pass" type="password" dir="ltr" autocomplete="current-password" required /></label>
+          <label class="field" id="coderow" hidden><span>الكود من الإيميل <small lang="en">Email code</small></span><input id="code" inputmode="numeric" dir="ltr" autocomplete="one-time-code" minlength="6" maxlength="10" /></label>
+          <label class="agreeline"><input id="sure" type="checkbox" required /><span>فاهم إن الحذف نهائي <small lang="en">I understand this cannot be undone</small></span></label>
+          <p class="note" id="msg" role="alert"></p>
+          <button class="btn danger" id="go">احذف حسابي <small lang="en">Delete my account</small></button>
+          <button class="btn ghostbtn" id="forgot" type="button">نسيت كلمة السر، ابعتلي كود <small lang="en">Send me a code</small></button>
+        </form>
+        <p id="done" role="status" hidden>انحذف حسابك وكل بياناته من السيرفر.<br /><span lang="en">Your account and its data have been deleted.</span></p>
+      </section>
+      <p>النسخة اللي على أجهزتك بتضل لحد ما تمسحها من إعدادات التطبيق أو تحذفه. ممكن تضل نسخ احتياطية عند مزود الخدمة لمدة محدودة.</p>
+      <p data-contact>إذا ما قدرت توصل لإيميلك، تواصل معنا: <a href="mailto:noreply.mizan@gmail.com" dir="ltr">noreply.mizan@gmail.com</a></p>
+      <p><a href="./privacy.html">سياسة الخصوصية <span lang="en">Privacy policy</span></a></p>
+    </main>
+  </body>
+</html>
